@@ -482,3 +482,6 @@ $RECYCLE.BIN/
 
 # Vim temporary swap files
 *.swp
+API/Library.API/library.db
+API/Library.API/library.db-shm
+API/Library.API/library.db-wal
